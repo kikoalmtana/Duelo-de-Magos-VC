@@ -1,0 +1,19 @@
+name: duelo_magos_vc
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - opencv
+  - matplotlib
+  - ipykernel
+  - jupyterlab
+  - pip
+  - pip:
+      - mediapipe
+      - ultralytics
+      - torch
+      - torchvision
+      - pygame
